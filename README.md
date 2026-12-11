@@ -183,4 +183,18 @@ The website has light and dark mode (toggle in the top right corner), and the ch
 
 Website elements have `data-testid` attributes to make them easy to find in tests.
 
-This repository does not include test automation: the application's tests are in a separate project.
+## Testing
+
+All the testing work is in the [`testes`](testes/) folder (in Portuguese):
+
+| Test type | Amount | Result |
+| --- | --- | --- |
+| Accessibility | 14 (ACE) | 4 bugs found |
+| Test cases | 16 (CT) | 16 passed |
+| Exploratory sessions (SBTM) | 3 (EXP) | 4 bugs found |
+| Manual API tests (Swagger) | 12 (API) | 11 passed, 1 failed (confirmed a bug) |
+| Performance (k6) | 3 (PERF) | Approved with 10 users; login above the limit with 20 users (risk logged) |
+| API automation (Mocha, Chai, Supertest) | 5 | 5 passed |
+| Web automation (Cypress) | 3 | 3 passed |
+
+The folder also includes the test plan, 9 documented bugs (BUG-01 to BUG-09) with severity and priority, and screenshots as evidence.
