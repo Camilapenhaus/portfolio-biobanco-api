@@ -200,4 +200,18 @@ O site tem **modo claro e modo escuro** (chavinha no canto superior direito); a 
 
 Os elementos do site têm atributos `data-testid`, para facilitar a localização dos elementos em testes.
 
-Este repositório não inclui automação de testes: os testes da aplicação ficam em um projeto separado.
+## Testes
+
+Todo o trabalho de testes está na pasta [`testes`](testes/):
+
+| Tipo de teste | Quantidade | Resultado |
+| --- | --- | --- |
+| Acessibilidade | 14 (ACE) | 4 defeitos encontrados |
+| Casos de teste | 16 (CT) | 16 com sucesso |
+| Sessões exploratórias (SBTM) | 3 (EXP) | 4 defeitos encontrados |
+| API manual (Swagger) | 12 (API) | 11 com sucesso; 1 falhou e confirmou um defeito |
+| Performance (k6) | 3 (PERF) | Aprovado com 10 usuários; login acima do limite com 20 usuários (risco registrado) |
+| Automação da API (Mocha, Chai, Supertest) | 5 | 5 aprovados |
+| Automação do site (Cypress) | 3 | 3 aprovados |
+
+A pasta também traz o plano de testes, 9 defeitos documentados (BUG-01 a BUG-09) com severidade e prioridade, e as evidências em prints.
